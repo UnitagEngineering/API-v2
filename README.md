@@ -35,6 +35,7 @@ https://api-v2.sandbox.unitag.io
 * [Domain names](#domain-names)
   * [Register a Domain](#register-a-domain-name)
   * [Validate a Domain](#validate-a-domain-name)
+  * [Retrieve domains](#list-all-domain-names-available)
 * [Analytics](#analytics)
   * [Retrieve QR Codes statistics](#retrieve-qr-codes-aggregated-stats)
 
