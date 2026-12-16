@@ -1,8 +1,11 @@
-# API V2
+# Unitag API
 
-> 📘 **Interactive reference:** this API is now described by an OpenAPI 3.1 spec
-> ([`openapi.yaml`](./openapi.yaml)), rendered with Scalar.
-> The spec is the source of truth; this README is kept as a human-readable mirror.
+OpenAPI specifications of the Unitag REST API. Documentation: https://developers.unitag.io
+
+| Version | Spec | Base URL | Status |
+| --- | --- | --- | --- |
+| v3 | [`v3/openapi.yaml`](./v3/openapi.yaml) | `https://api-v3.unitag.io` | Current |
+| v2 | [`v2/openapi.yaml`](./v2/openapi.yaml) | `https://api-v2.unitag.io` | Deprecated |
 
 ## Introduction
 
@@ -10,9 +13,13 @@ Unitag provides a simple yet powerful REST API to integrate the generation of QR
 
 ## General
 
+### Migrating from API v2
+
+API v3 exposes the same endpoints as API v2: switch your base URL from `https://api-v2.unitag.io` to `https://api-v3.unitag.io`. API v2 remains available for existing integrations; its sunset date will be announced soon.
+
 ### Sandbox
 
-A public sandbox is available for testing the generation of QR Codes. In this environment you are limited to 1000 calls per day, if additional operations are needed please contact our support. In addition, any QR Code created will be deleted after 6 months, upon scanning they will return an HTTP 404 from our resolvers.
+A sandbox is available to customers on a paid plan for testing the generation of QR Codes. In this environment you are limited to 1000 calls per day, if additional operations are needed please contact our support. In addition, any QR Code created will be deleted after 6 months, upon scanning they will return an HTTP 404 from our resolvers.
 
 Those limitations reset every day at midnight (00:00am) GMT
 
@@ -22,7 +29,7 @@ When testing your API connectivity make sure to use the following URLs:
 
 REST API  
 
-https://api-v2.sandbox.unitag.io
+https://api-v3.sandbox.unitag.io
 
 ## Content
 
@@ -80,7 +87,7 @@ The REST API endpoints are as follows:
 
 REST API  
 
-https://api-v2.unitag.io
+https://api-v3.unitag.io
 
 ### Requests
 
@@ -128,7 +135,7 @@ Each of those counters are reset every day at midnight (00:00am GMT)
 
 ### Generating an API Key
 
-You can generate an API key from https://console.sandbox.unitag.io/settings section API.
+You can generate an API key from https://console.unitag.io/settings section API.
 In case of issue, please contact our Support Team (via the support button in your dashboard) in order to gain access to it and receive your credentials.
 
 You can then call Unitag API endpoints by adding your API key as a header to the request such as:
