@@ -1,10 +1,14 @@
 openapi: 3.1.0
 info:
-  title: Unitag API v2
+  title: Unitag API v2 (deprecated)
   version: "2.0.0"
   description: |
     Unitag provides a simple yet powerful REST API to integrate QR Code generation,
     management and analytics into your application.
+
+    > **Deprecated.** API v2 remains available for existing integrations, but a sunset
+    > date will be announced soon. New integrations should use API v3, which exposes the
+    > same endpoints at `https://api-v3.unitag.io`.
 
     ## Authentication
     Pass your API key in the `X-Unitag-ApiKey` header on every request. Keys are
@@ -1317,9 +1321,8 @@ components:
         destination_url: { type: string, format: uri }
         position: { type: integer }
         fired_at:
-          type: string
+          type: [string, 'null']
           format: date-time
-          nullable: true
           description: Null until the rule has been applied.
 
     ScheduleList:
